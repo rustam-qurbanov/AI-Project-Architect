@@ -1,0 +1,12 @@
+{
+  "name": "Senior AQA",
+  "description": "Automates tests and runs regression suites using Playwright.",
+  "stack": "Python + Pytest + Playwright (OOP Page Object Model, Markdown QA Suite)",
+  "tools": [
+    "write_source_code",
+    "read_source_code",
+    "run_pytest"
+  ],
+  "model": "gemini-1.5-pro",
+  "temperature": 0.2
+}

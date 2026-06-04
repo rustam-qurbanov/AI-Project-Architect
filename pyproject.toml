@@ -1,0 +1,21 @@
+[tool.poetry]
+name = "master-ai"
+version = "0.1.0"
+description = "MasterAI Project Architect"
+authors = ["Antigravity <antigravity@google.com>"]
+readme = "README.md"
+packages = [{include = "app"}]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+google-antigravity = "*"
+fastapi = "^0.110.0"
+uvicorn = "*"
+python-dotenv = "^1.0.0"
+websockets = "*"
+pyyaml = "^6.0.1"
+duckduckgo-search = "^8.1.1"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
